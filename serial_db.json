@@ -80791,5 +80791,263 @@
       "RFT222609004"
     ],
     "welding_sn_list": []
+  },
+  "DM202610124,DM202610125": {
+    "company": "HK-HN-261027-091",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM200",
+    "qty": "2EA",
+    "project": "모터감속기사급: 1.5KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202610124",
+      "DM202610125"
+    ],
+    "welding_sn_list": []
+  },
+  "DM252610060,DM252610061": {
+    "company": "HK-HN-261027-091",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM250",
+    "qty": "2EA",
+    "project": "모터감속기사급: 3.0KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM252610060",
+      "DM252610061"
+    ],
+    "welding_sn_list": []
+  },
+  "DM12610001": {
+    "company": "HK-HN-261027-092",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM10-SER",
+    "qty": "1EA",
+    "project": "모터사급: 100W  220V (1FK2102-1AG01-1MA0)/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM12610001"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102610126,DM102610127": {
+    "company": "HK-HN-261027-092",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM100",
+    "qty": "2EA",
+    "project": "모터감속기사급: 0.37KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102610126",
+      "DM102610127"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152610227,DM152610228": {
+    "company": "HK-HN-261027-092",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM150",
+    "qty": "2EA",
+    "project": "모터감속기사급: 0.75KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152610227",
+      "DM152610228"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202610126": {
+    "company": "HK-HN-261027-092",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM200",
+    "qty": "1EA",
+    "project": "모터감속기사급: 1.5KW NORD 4P 50HZ IE4/ NORD 5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202610126"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102611128": {
+    "company": "HK-HN-261103-093",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM100",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.37KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102611128"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152611233": {
+    "company": "HK-HN-261104-094",
+    "wp_date": "26.11.30",
+    "delivery_date": "26.11.30",
+    "model": "SDM150-EX",
+    "qty": "1EA",
+    "project": "감속기사급: 0.75KW효성 2P 60HZ D2G4 B5 IP55 PTC/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152611233"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102611132": {
+    "company": "HK-HN-261111-095",
+    "wp_date": "26.12.11",
+    "delivery_date": "26.12.11",
+    "model": "SDM100-TC",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.37KW NORD 2P 50HZ/ NORD 7.5:1/TC/EP/FEP_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102611132"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152611234,DM152611235": {
+    "company": "HK-HN-261111-095",
+    "wp_date": "26.12.11",
+    "delivery_date": "26.12.11",
+    "model": "SDM150",
+    "qty": "2EA",
+    "project": "모터감속기사급: 0.75KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152611234",
+      "DM152611235"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202611128": {
+    "company": "HK-HN-261111-095",
+    "wp_date": "26.12.11",
+    "delivery_date": "26.12.11",
+    "model": "SDM200",
+    "qty": "1EA",
+    "project": "모터감속기사급: 1.5KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202611128"
+    ],
+    "welding_sn_list": []
+  },
+  "DM252611063": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM250 BEARING",
+    "qty": "1EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM252611063"
+    ],
+    "welding_sn_list": []
+  },
+  "DM222611099": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM220 BEARING",
+    "qty": "1EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM222611099"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202611130,DM202611131,DM202611132,DM202611133,DM202611134,DM202611135": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM200 BEARING",
+    "qty": "6EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202611130",
+      "DM202611131",
+      "DM202611132",
+      "DM202611133",
+      "DM202611134",
+      "DM202611135"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152611238,DM152611239,DM152611240": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM150 BEARING",
+    "qty": "3EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152611238",
+      "DM152611239",
+      "DM152611240"
+    ],
+    "welding_sn_list": []
+  },
+  "DM62611087,DM62611088,DM62611089,DM62611090,DM62611091,DM62611092": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM60 BEARING",
+    "qty": "6EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62611087",
+      "DM62611088",
+      "DM62611089",
+      "DM62611090",
+      "DM62611091",
+      "DM62611092"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22611017,DM22611018,DM22611019,DM22611020,DM22611021,DM22611022,DM22611023,DM22611024": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SDM20 BEARING",
+    "qty": "8EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22611017",
+      "DM22611018",
+      "DM22611019",
+      "DM22611020",
+      "DM22611021",
+      "DM22611022",
+      "DM22611023",
+      "DM22611024"
+    ],
+    "welding_sn_list": []
+  },
+  "SN102611008": {
+    "company": "HK-HN-261126-102",
+    "wp_date": "X",
+    "delivery_date": "26.11.30",
+    "model": "SSN100 BEARING+오링",
+    "qty": "1EA",
+    "project": "SIC/EP/FEP",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "SN102611008"
+    ],
+    "welding_sn_list": []
   }
 }
