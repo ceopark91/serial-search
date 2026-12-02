@@ -81049,5 +81049,31 @@
       "SN102611008"
     ],
     "welding_sn_list": []
+  },
+  "DM152611232": {
+    "company": "SANITECH (26-01)\n 인도",
+    "wp_date": "26.11.11",
+    "delivery_date": "26.12.02",
+    "model": "SDM150",
+    "qty": "1EA",
+    "project": "0.75KW NORD 2P 60HZ (265/460V)/ NORD 7.5:1/TC/EP/EPDM_자켓 (W-판재웰딩 CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152611232"
+    ],
+    "welding_sn_list": []
+  },
+  "DP102611004": {
+    "company": "젤코",
+    "wp_date": "26.11.19",
+    "delivery_date": "26.12.02",
+    "model": "SDP100",
+    "qty": "1EA",
+    "project": "0.75KW지멘스 4P 60HZ/TC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DP102611004"
+    ],
+    "welding_sn_list": []
   }
 }
