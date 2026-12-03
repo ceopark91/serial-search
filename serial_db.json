@@ -81075,5 +81075,31 @@
       "DP102611004"
     ],
     "welding_sn_list": []
+  },
+  "RFT62610001": {
+    "company": "HK-HN-261006-086",
+    "wp_date": "26.11.20",
+    "delivery_date": "26.11.20",
+    "model": "SRFT60-M50",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.18KW 4P IE4/ SEW 8:1/SI3N4/EP/FEP_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "RFT62610001"
+    ],
+    "welding_sn_list": []
+  },
+  "RFT62610002": {
+    "company": "HK-HN-261006-086",
+    "wp_date": "26.11.20",
+    "delivery_date": "26.11.20",
+    "model": "SRFT60-M15",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.18KW 4P IE4/ SEW 8:1/SI3N4/EP/FEP_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "RFT62610002"
+    ],
+    "welding_sn_list": []
   }
 }
