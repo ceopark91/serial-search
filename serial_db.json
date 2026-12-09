@@ -81194,5 +81194,18 @@
       "DM152609217"
     ],
     "welding_sn_list": []
+  },
+  "DM102611131": {
+    "company": "SBE(26-02)\n방글라데시",
+    "wp_date": "26.12.17",
+    "delivery_date": "26.12.17",
+    "model": "SDM100",
+    "qty": "1EA",
+    "project": "0.37KW NORD 2P 60HZ 강제팬/ NORD 7.5:1/TC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102611131"
+    ],
+    "welding_sn_list": []
   }
 }
