@@ -81207,5 +81207,18 @@
       "DM102611131"
     ],
     "welding_sn_list": []
+  },
+  "DM62611093": {
+    "company": "에이피이\n(삼진제약)",
+    "wp_date": "26.12.07",
+    "delivery_date": "26.12.21",
+    "model": "SDM60",
+    "qty": "1EA",
+    "project": "0.18KW NORD 2P 60HZ/ NORD 7.5:1/TC/EP/EPDM_자켓 (W-CLAMP)/ 근접센서홀가공/모터커버포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62611093"
+    ],
+    "welding_sn_list": []
   }
 }
