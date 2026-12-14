@@ -81220,5 +81220,18 @@
       "DM62611093"
     ],
     "welding_sn_list": []
+  },
+  "DP62611003": {
+    "company": "IBN SINA(26-02)\n방글라데시",
+    "wp_date": "추후제작",
+    "delivery_date": "26.12.15",
+    "model": "SDP60",
+    "qty": "1EA",
+    "project": "0.18KW지멘스 4P 50HZ/TC/EP/EPDM_싱글 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DP62611003"
+    ],
+    "welding_sn_list": []
   }
 }
