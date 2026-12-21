@@ -81418,5 +81418,216 @@
       "DM15261118~1~2~BT"
     ],
     "welding_sn_list": []
+  },
+  "DM102611133": {
+    "company": "MONOVATE(일본)",
+    "wp_date": "26.11.24",
+    "delivery_date": "26.12.21",
+    "model": "SDM100",
+    "qty": "1EA",
+    "project": "모터사급: 0.4KW 미츠비시 2P 3상 60HZ 220V/ NORD 7.5:1/TC/EP/FEP_자켓 (W-CLAMP)/ W/P판재 제작요망/ 오링 2개 여분 추가 포장",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102611133"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152611237": {
+    "company": "HK-HN-261120-097",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.21",
+    "model": "SDM150-EX",
+    "qty": "1EA",
+    "project": "감속기사급: 0.75KW효성 2P 60HZ D2G4 B5 IP55 PTC/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152611237"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22611025": {
+    "company": "HK-HN-261125-100",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.21",
+    "model": "SDM20-SER",
+    "qty": "1EA",
+    "project": "모터사급: 400W (1FL6042-1AF61-2AA1) 380V/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22611025"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22611026,DM22611027,DM22611028,DM22611029": {
+    "company": "HK-HN-261125-100",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.21",
+    "model": "SDM20",
+    "qty": "4EA",
+    "project": "모터감속기사급: 0.18KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22611026",
+      "DM22611027",
+      "DM22611028",
+      "DM22611029"
+    ],
+    "welding_sn_list": []
+  },
+  "DM12611002": {
+    "company": "HK-HN-261125-100",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.21",
+    "model": "SDM10-SER HO+RO",
+    "qty": "1EA",
+    "project": "모터사급: 100W  220V (1FK2102-1AG01-1MA0)_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM12611002"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22612030,DM22612031": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM20 BE",
+    "qty": "2EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22612030",
+      "DM22612031"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202612141,DM202612142,DM202612143": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM200 IM",
+    "qty": "3EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202612141",
+      "DM202612142",
+      "DM202612143"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202612141,DM202612142,DM202612143,DM202612144": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM200 BE",
+    "qty": "4EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202612141",
+      "DM202612142",
+      "DM202612143",
+      "DM202612144"
+    ],
+    "welding_sn_list": []
+  },
+  "DM222612103,DM222612104,DM222612105": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM220 BE",
+    "qty": "3EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM222612103",
+      "DM222612104",
+      "DM222612105"
+    ],
+    "welding_sn_list": []
+  },
+  "DM252612067,DM252612068": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM250 IM",
+    "qty": "2EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM252612067",
+      "DM252612068"
+    ],
+    "welding_sn_list": []
+  },
+  "DM252612067": {
+    "company": "HK-HN-261207-106",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM250 BE",
+    "qty": "1EA",
+    "project": "SIC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM252612067"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102612146,DM102612147,DM102612148,DM102612149": {
+    "company": "HK-HN-261209-108",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM100 BE",
+    "qty": "4EA",
+    "project": "TC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102612146",
+      "DM102612147",
+      "DM102612148",
+      "DM102612149"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102612146,DM102612147": {
+    "company": "HK-HN-261209-108",
+    "wp_date": "X",
+    "delivery_date": "26.12.21",
+    "model": "SDM100 IM",
+    "qty": "2EA",
+    "project": "TC/EP/EPDM",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102612146",
+      "DM102612147"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152612253": {
+    "company": "HK-HN-261209-109",
+    "wp_date": "27.01.15",
+    "delivery_date": "27.01.15",
+    "model": "SDM150-EX",
+    "qty": "1EA",
+    "project": "감속기사급: 0.75KW효성 2P 60HZ D2G4 B5 IP55 PTC/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152612253"
+    ],
+    "welding_sn_list": []
+  },
+  "SA152612251": {
+    "company": "국진과미래",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.16",
+    "model": "SA150(품목확인)-->",
+    "qty": "1EA",
+    "project": "(로터/샤프트/웰딩/감속기) 만 출고",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "SA152612251"
+    ],
+    "welding_sn_list": []
   }
 }
