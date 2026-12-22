@@ -81629,5 +81629,19 @@
       "SA152612251"
     ],
     "welding_sn_list": []
+  },
+  "DM252611065,DM252611066": {
+    "company": "매일유업 광주",
+    "wp_date": "26.12.21",
+    "delivery_date": "26.12.21",
+    "model": "SDM250",
+    "qty": "2EA",
+    "project": "3.0KW NORD 4P 60HZ/ NORD 5:1/TC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM252611065",
+      "DM252611066"
+    ],
+    "welding_sn_list": []
   }
 }
