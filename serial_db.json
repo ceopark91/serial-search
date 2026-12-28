@@ -81643,5 +81643,97 @@
       "DM252611066"
     ],
     "welding_sn_list": []
+  },
+  "DM12612003": {
+    "company": "HK-HN-261208-107",
+    "wp_date": "26.12.28",
+    "delivery_date": "26.12.28",
+    "model": "SDM10-SER",
+    "qty": "1EA",
+    "project": "모터사급: 100W  220V (1FL6024-2AF21-1AA1)/SIC/EP/FEP_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM12612003"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22612032": {
+    "company": "HK-HN-261208-107",
+    "wp_date": "26.12.28",
+    "delivery_date": "26.12.28",
+    "model": "SDM20-F",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.18KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22612032"
+    ],
+    "welding_sn_list": []
+  },
+  "DM22612033": {
+    "company": "HK-HN-261208-107",
+    "wp_date": "26.12.28",
+    "delivery_date": "26.12.28",
+    "model": "SDM20",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.18KW NORD 2P 50HZ/ NORD 7.5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM22612033"
+    ],
+    "welding_sn_list": []
+  },
+  "DP102612005": {
+    "company": "HK-HN-261208-107",
+    "wp_date": "26.12.28",
+    "delivery_date": "26.12.28",
+    "model": "SDP100",
+    "qty": "1EA",
+    "project": "0.75KW 지멘스 4P IE3(INNOMOTICS)/ SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DP102612005"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152612252": {
+    "company": "BLESSINDO (26-04)\n인도네시아",
+    "wp_date": "26.12.30",
+    "delivery_date": "26.12.30",
+    "model": "SDM150",
+    "qty": "1EA",
+    "project": "0.75KW NORD 2P 60HZ/ NORD 7.5:1/TC/EP/EPDM_싱글 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152612252"
+    ],
+    "welding_sn_list": []
+  },
+  "DM62612102": {
+    "company": "BLESSINDO (26-04)\n인도네시아",
+    "wp_date": "26.12.30",
+    "delivery_date": "26.12.30",
+    "model": "SDM60 BEARING",
+    "qty": "1EA",
+    "project": "TC",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62612102"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152612255,DM152612256": {
+    "company": "HK-HN-261216-112",
+    "wp_date": "27.01.15",
+    "delivery_date": "27.01.15",
+    "model": "SDM150-EX",
+    "qty": "2EA",
+    "project": "감속기사급: 0.75KW효성 2P 60HZ D2G4 B5 IP55 PTC/ NORD 7.5:1/SIC/EP/FEP_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152612255",
+      "DM152612256"
+    ],
+    "welding_sn_list": []
   }
 }
