@@ -81735,5 +81735,18 @@
       "DM152612256"
     ],
     "welding_sn_list": []
+  },
+  "RF62610004": {
+    "company": "BIOZEEN (26-01)\n인도",
+    "wp_date": "26.12.29",
+    "delivery_date": "26.12.29",
+    "model": "SRF60",
+    "qty": "1EA",
+    "project": "ROSSI 180W 60HZ 3상 4P 380V IE2, CE/TC/EP/EPDM FDA_자켓 (W-CLAMP)/ 2DP 근접센서",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "RF62610004"
+    ],
+    "welding_sn_list": []
   }
 }
