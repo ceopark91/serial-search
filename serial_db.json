@@ -81748,5 +81748,153 @@
       "RF62610004"
     ],
     "welding_sn_list": []
+  },
+  "HS130261001": {
+    "company": "HK-FT-261021-050",
+    "wp_date": "26.12.24",
+    "delivery_date": "26.12.24",
+    "model": "HS1300-C10000",
+    "qty": "1EA",
+    "project": "모터감속기사급: 7.5KW NORD 4P 50HZ/ NORD 27.91:1/TC/EP/EPDM_자켓 (W-BOLT)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "HS130261001"
+    ],
+    "welding_sn_list": []
+  },
+  "DM62612101": {
+    "company": "HK-FT-261203-053",
+    "wp_date": "26.12.24",
+    "delivery_date": "26.12.24",
+    "model": "SDM60",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.18KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62612101"
+    ],
+    "welding_sn_list": []
+  },
+  "DM102612144,DM102612145": {
+    "company": "HK-FT-261203-053",
+    "wp_date": "26.12.24",
+    "delivery_date": "26.12.24",
+    "model": "SDM100",
+    "qty": "2EA",
+    "project": "모터감속기사급: 0.37KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM102612144",
+      "DM102612145"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152612248": {
+    "company": "HK-FT-261203-053",
+    "wp_date": "26.12.24",
+    "delivery_date": "26.12.24",
+    "model": "SDM150",
+    "qty": "1EA",
+    "project": "모터감속기사급: 0.75KW NORD 4P 50HZ/ NORD 5:1/SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152612248"
+    ],
+    "welding_sn_list": []
+  },
+  "DM62612103": {
+    "company": "HK-FT-261209-054",
+    "wp_date": "26.12.24",
+    "delivery_date": "26.12.24",
+    "model": "SDM60-SER",
+    "qty": "1EA",
+    "project": "모터사급: 100W (1FL6024-2AF21-1AA1) 220V/ SIC/EP/EPDM_자켓 (W-CLAMP)",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62612103"
+    ],
+    "welding_sn_list": []
+  },
+  "RF102609009": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SRF100",
+    "qty": "1EA",
+    "project": "0.18KW NORD 4P 60HZ/ NORD 10:1/TC/EP/FEP/블레이드 EPDM_ 자켓 (W-CLAMP)/ 모터커버+블레이드포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "RF102609009"
+    ],
+    "welding_sn_list": []
+  },
+  "RF152609007": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SRF150",
+    "qty": "1EA",
+    "project": "0.37KW NORD 4P 60HZ/ NORD 10:1/TC/EP/FEP/블레이드 EPDM_ 자켓 (W-CLAMP)/ 모터커버+블레이드포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "RF152609007"
+    ],
+    "welding_sn_list": []
+  },
+  "DM62609081,DM62609082,DM62609083": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SDM60",
+    "qty": "3EA",
+    "project": "0.18KW NORD 2P 60HZ/ NORD 7.5:1/TC/EP/EPDM_ 자켓 (W-CLAMP)/ 모터커버포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM62609081",
+      "DM62609082",
+      "DM62609083"
+    ],
+    "welding_sn_list": []
+  },
+  "DM152609183,DM152609184,DM152609185": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SDM150",
+    "qty": "3EA",
+    "project": "0.75KW NORD 2P 60HZ/ NORD 7.5:1/TC/EP/EPDM_ 자켓 (W-CLAMP)/ 모터커버포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM152609183",
+      "DM152609184",
+      "DM152609185"
+    ],
+    "welding_sn_list": []
+  },
+  "DM202609109": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SDM200",
+    "qty": "1EA",
+    "project": "1.5KW NORD 4P 60HZ/ NORD 5:1/TC/EP/EPDM_ 자켓 (W-BOLT)/ 모터커버포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "DM202609109"
+    ],
+    "welding_sn_list": []
+  },
+  "SN102609007": {
+    "company": "바이오시스템이엔지",
+    "wp_date": "26.09.23",
+    "delivery_date": "26.12.30",
+    "model": "SSN100",
+    "qty": "1EA",
+    "project": "1.5KW 지멘스 2P 60HZ/TC/EP/EPDM_ 자켓 (W-CLAMP)/ 모터커버포함",
+    "source_sheet": "RAW_ALL",
+    "sn_list": [
+      "SN102609007"
+    ],
+    "welding_sn_list": []
   }
 }
